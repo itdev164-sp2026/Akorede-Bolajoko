@@ -20,6 +20,13 @@ module.exports = {
     }
   },
   plugins: [
+    {
+      resolve: `gatsby-source-contentful`,
+      options: {
+        spaceId: `s9xydurej7jh`,
+        accessToken: `2rhFIqnFfTn8ChWaWTgIAY34uVFuMK0LZ0sHhTG6ztI`
+      }
+    },
     `gatsby-plugin-image`,
     {
       resolve: `gatsby-source-filesystem`,
